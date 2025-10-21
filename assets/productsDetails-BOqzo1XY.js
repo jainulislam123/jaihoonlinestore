@@ -1,0 +1,1 @@
+import{Z as o,g as r}from"./zoomProduct-C-cFXhfX.js";const n=()=>{const e=document.querySelector(".zoom-image");document.querySelectorAll(".box").forEach(t=>{t.addEventListener("click",c=>{e.src=c.target.src,o()})})};o();n();r();
